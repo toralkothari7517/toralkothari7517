@@ -59,12 +59,6 @@ I am an Information Technology student motivated to solve core algorithmic probl
 
 ## 📈 Stats & Activity
 
-### LeetCode
-<p align="left">
-  <a href="https://leetcode.com/toralkothari/">
-    <img src="https://leetcard.jacoblin.cool/toralkothari?theme=tokyonight&font=Syne&ext=activity" alt="Toral's LeetCode Stats" />
-  </a>
-</p>
 
 ### GitHub
 <p align="left">
